@@ -135,7 +135,7 @@ Interested in Artificial Intelligence, Machine Learning, Deep Learning, and Comp
 
 GitHub: [@ayanahmad0044](https://github.com/ayanahmad0044)
 
-LinkedIn: [Connect with me](https://www.linkedin.com/)
+
 
 ---
 
